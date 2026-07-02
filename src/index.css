@@ -1,0 +1,371 @@
+:root {
+  --verde: #12382b;
+  --verde-medio: #1f5c45;
+  --verde-claro: #42b883;
+  --fundo: #f4f6f5;
+  --card: #ffffff;
+  --texto: #1d1d1d;
+  --texto-secundario: #666;
+  --borda: #e2e2e2;
+  --sombra: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+/* MENU */
+.navbar {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+
+  display: flex;
+  gap: 10px;
+
+  background: rgba(255, 255, 255, 0.88);
+  padding: 10px;
+  border-radius: 999px;
+  box-shadow: var(--sombra);
+  backdrop-filter: blur(8px);
+}
+
+.navbar button {
+  border: none;
+  background: transparent;
+  color: var(--verde);
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.navbar button:hover,
+.navbar button.active {
+  background: var(--verde);
+  color: white;
+}
+
+/* HOME */
+.home {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 0 9%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.home-content {
+  max-width: 650px;
+  color: white;
+}
+
+.home-content h1 {
+  font-size: 4.5rem;
+  line-height: 1;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.home-content p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 30px;
+  color: #f1f1f1;
+}
+
+.home-content button {
+  background: var(--verde-claro);
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 999px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* PÁGINAS INTERNAS */
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 120px 24px 60px;
+}
+
+.page-header {
+  margin-bottom: 28px;
+}
+
+.page-header h1 {
+  color: var(--verde);
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  color: var(--texto-secundario);
+}
+
+.btn-voltar {
+  margin-bottom: 20px;
+  background: transparent;
+  border: 1px solid var(--verde);
+  color: var(--verde);
+  padding: 9px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--sombra);
+  margin-bottom: 24px;
+}
+
+.card h2,
+.card h3 {
+  color: var(--verde);
+  margin-bottom: 16px;
+}
+
+.card input,
+.card select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+.btn-primary {
+  background: var(--verde);
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background: var(--verde-medio);
+}
+
+.lista {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+}
+
+.lista li {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: var(--sombra);
+}
+
+.tag {
+  color: var(--texto-secundario);
+  font-size: 0.9rem;
+}
+
+.vazio {
+  color: var(--texto-secundario);
+  font-style: italic;
+}
+/* ===== MENU MODERNO ===== */
+
+.navbar {
+  position: fixed;
+  top: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 92%;
+  max-width: 1200px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 28px;
+
+  background: rgba(255,255,255,.92);
+  backdrop-filter: blur(12px);
+
+  border-radius: 50px;
+
+  box-shadow: 0 8px 30px rgba(0,0,0,.12);
+
+  z-index: 999;
+}
+
+.home-nav{
+    background: rgba(255,255,255,.15);
+    border:1px solid rgba(255,255,255,.25);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo span{
+    font-size:28px;
+}
+
+.logo h3{
+    margin:0;
+    color:#fff;
+    font-size:22px;
+    font-weight:700;
+}
+
+.navbar:not(.home-nav) .logo h3{
+    color:#154734;
+}
+
+.menu-links{
+    display:flex;
+    gap:10px;
+}
+
+.menu-links button{
+    border:none;
+    background:transparent;
+    color:#fff;
+    padding:10px 18px;
+    border-radius:30px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.navbar:not(.home-nav) .menu-links button{
+    color:#154734;
+}
+
+.menu-links button:hover{
+    background:#2E8B57;
+    color:white;
+}
+
+.menu-links button.active{
+    background:#2E8B57;
+    color:white;
+}
+/* ================= HOME ================= */
+
+.home{
+    height:100vh;
+    background-image:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.45)),
+    url("./assets/mineradora.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    padding:0 9%;
+}
+
+.home-content{
+    max-width:650px;
+    color:white;
+}
+
+.subtitulo{
+    color:#8BE39B;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.home-content h1{
+    margin-top:15px;
+    margin-bottom:25px;
+
+    color:white;
+
+    font-size:72px;
+
+    line-height:1.05;
+
+    font-weight:800;
+}
+
+.home-content p{
+
+    color:#ECECEC;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+    max-width:560px;
+}
+
+.home-content .btn-primary{
+
+    background:#2E8B57;
+
+    padding:16px 34px;
+
+    border-radius:50px;
+
+    font-size:17px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.home-content .btn-primary:hover{
+
+    background:#246f45;
+
+    transform:translateY(-2px);
+
+    transition:.25s;
+}
+.page-subtitle {
+  color: #2e8b57;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+@media (max-width: 700px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
